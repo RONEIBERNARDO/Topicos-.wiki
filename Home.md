@@ -10,5 +10,5 @@ Com o Android versão 4.4 e superiores. O envio dos arquivos para a nuvem será 
 
 ## Links
 * [Documento de requisito](https://github.com/RONEIBERNARDO/Topicos-/wiki/Documento-de-requisito)
-
+* [Documento de funcionalidades](https://github.com/RONEIBERNARDO/Topicos-/wiki/Documento-de-funcionalidades)
 
