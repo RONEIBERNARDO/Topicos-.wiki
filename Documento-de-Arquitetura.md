@@ -1,0 +1,11 @@
+# Introdução
+
+com o funcionamento completo do sistema, este documento visa detalhar cada processo, com explicações e diagramas das tecnologia envolvida 
+
+# Sobre
+
+Este Projeto foi desenvolvido para o lazer dos usuarios e agilidade na execuçao, Tem por conceito, enviar documentos a servidores de armazenagem remotos (nuvem), fazer o envio até uma plataforma esp2866 e por ultimo transformar a informação em luz acesa ou apagada. Mas seu principal objetivo é fornecer aos desenvolvedores a aprovação na 4a série de Sistemas de Informação.
+
+# Diagrama
+
+
