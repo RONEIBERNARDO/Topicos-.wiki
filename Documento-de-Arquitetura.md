@@ -8,4 +8,9 @@ Este Projeto foi desenvolvido para o lazer dos usuarios e agilidade na execuçao
 
 # Diagrama
 
+![Descrição da imagem](https://i.imgur.com/UbQOTQo.jpg)
 
+# Principais Tecnologias
+
+* Nuvem: Funciona como uma intermediaria, que recebe as informações e fornece. Utilizada no projeto pela facilidade e eficiência.
+* ESP3286: Funciona como receptor dos comandos da nuvem.
