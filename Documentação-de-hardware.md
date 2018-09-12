@@ -4,3 +4,22 @@ O ESP8266 é um System-On-Chip com Wi-Fi embutido Tem conectores GPIO, barrament
 Existem módulos de diferentes tamanhos e fabricantes.
 
 ![](https://i.imgur.com/p1G82D6.jpg)
+
+![](https://i.imgur.com/Dn9GXJV.jpg)
+
+## Precificação
+
+* [ESP8266- 01- 20,00$](https://produto.mercadolivre.com.br/MLB-758545970-modulo-wifi-esp8266-80211-serial-para-arduino-_JM)
+* [FTDI- 27,90$](https://produto.mercadolivre.com.br/MLB-1012733300-conversor-usb-serial-rs232-ftdi-ft232rl-ft232-ttl-arduino-_JM)
+* [FONTE HI-LINK-pm1- 21,90$](https://produto.mercadolivre.com.br/MLB-762482081-mini-fonte-hi-link-hlk-pm01-110-220v-5v-esp8266-0081-_JM)
+* [MODULO STEP DOWN- 06,49$](https://produto.mercadolivre.com.br/MLB-755371294-modulo-step-down-dcdc-mp2307-regulador-lm2596-0034-_JM)
+* [TRANSISTOR 2N2222- 09,99$](https://produto.mercadolivre.com.br/MLB-713590633-transistor-npn-2n2222-60v-1ampere-25-pecas-_JM)
+* [CAPACITOR CERAMICO 100nf- 00,02$](https://produto.mercadolivre.com.br/MLB-1049542919-50-unidades-capacitor-cermico-100nf-x-50v-frete-12-_JM)
+* [RESISISTOR 1K- 01,75$](https://produto.mercadolivre.com.br/MLB-985731588-resistor-1k-14w-4-pc-para-ligar-led-em-12v-frete-1000-_JM)
+* [RESISTOR 47K- 00,95$](https://www.eletrogate.com/resistor-47k-1-4w-10-unidades?utm_source=Site&utm_medium=GoogleMerchant&utm_campaign=GoogleMerchant&gclid=CjwKCAjw8uLcBRACEiwAaL6MSTQ32RImNvJ5rF67WH5IHyXvMttkivlJRSwJNz68QU0mhw64nrlHOxoCyYYQAvD_BwE)
+* [MODULO RELE 5V- 06,00$](https://produto.mercadolivre.com.br/MLB-1024105856-modulo-rele-5v-1-canal-arduino-pic-_JM)
+
+## Links úteis
+
+* [Guia do Usuário do ESP8266](https://www.filipeflop.com/blog/guia-do-usuario-do-esp8266/)
+* [Apresentando o módulo ESP8266](https://www.embarcados.com.br/modulo-esp8266/)
