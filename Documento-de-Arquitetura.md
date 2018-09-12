@@ -1,6 +1,6 @@
 # Introdução
 
-com o funcionamento completo do sistema, este documento visa detalhar cada processo, com explicações e diagramas das tecnologia envolvida 
+Com o funcionamento completo do sistema, este documento visa detalhar cada processo, com explicações e diagramas das tecnologia envolvida 
 
 # Sobre
 
