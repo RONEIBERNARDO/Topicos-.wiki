@@ -5,3 +5,10 @@ O protocolo se destaca pelo seu pequeno tamanho, baixo consumo de energia, pacot
 No modelo pub/sub existe um centralizador de mensagens chamado broker, que é encarregado de enviar todas as mensagens aos destinatários interessados. Ao publicar uma mensagem os clientes definem o tópico, e o broker encaminha a mensagem a todos os clientes inscritos naquele tópico.
 
 No projeto o MQTT será utilizado tanto no aplicativo Android quanto no ESP8266 para enviar e receber dados. 
+
+## Links
+* [Documento de requisito](https://github.com/RONEIBERNARDO/Topicos-/wiki/Documento-de-requisito)
+* [Documento de funcionalidades](https://github.com/RONEIBERNARDO/Topicos-/wiki/Documento-de-funcionalidades)
+* [Documento de Arquitetura](https://github.com/RONEIBERNARDO/Topicos-/wiki/Documento-de-Arquitetura)
+* [Documentação de hardware](https://github.com/RONEIBERNARDO/Topicos-/wiki/Documenta%C3%A7%C3%A3o-de-hardware)
+* [Documentação de Código](https://github.com/RONEIBERNARDO/Topicos-/wiki/Documenta%C3%A7%C3%A3o-de-C%C3%B3digo)
