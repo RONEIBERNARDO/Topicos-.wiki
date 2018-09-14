@@ -14,3 +14,10 @@
 * **E** ordena sua ligação
 * **ENTÃO** A lampada e acesa
 * **E** retorna uma mensagem de sucesso (acende uma lampada virtual no app)
+
+## Links
+* [Documento de requisito](https://github.com/RONEIBERNARDO/Topicos-/wiki/Documento-de-requisito)
+* [Documento de funcionalidades](https://github.com/RONEIBERNARDO/Topicos-/wiki/Documento-de-funcionalidades)
+* [Documento de Arquitetura](https://github.com/RONEIBERNARDO/Topicos-/wiki/Documento-de-Arquitetura)
+* [Documentação de hardware](https://github.com/RONEIBERNARDO/Topicos-/wiki/Documenta%C3%A7%C3%A3o-de-hardware)
+* [Documentação de Código](https://github.com/RONEIBERNARDO/Topicos-/wiki/Documenta%C3%A7%C3%A3o-de-C%C3%B3digo)
